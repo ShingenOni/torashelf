@@ -30,6 +30,11 @@
 // Everything produced here is tagged dataSource: "SCRAPED" — automated,
 // lower-trust tier until community-confirmed, same as the rest of the app's
 // scraped data.
+//
+// This script rewrites seed-data.json from scratch, which drops the games
+// scripts/find-boutique-physical-releases.mjs appended (Limited Run Games /
+// Lost in Cult). After re-running it, run that script again with
+// --write-seed to put them back.
 
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
