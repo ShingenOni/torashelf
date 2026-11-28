@@ -119625,5 +119625,993 @@
         "notes": "From a 2017-era language tracker — may not reflect later patches."
       }
     ]
+  },
+  {
+    "title": "9th Dawn III",
+    "publisher": "Valorware",
+    "releaseDate": "2020-10-06",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "EN"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/9th-dawn-iii-switch",
+        "notes": "Physical release distributed by Limited Run Games; print region assumed North American, not confirmed."
+      }
+    ]
+  },
+  {
+    "title": "Apico",
+    "publisher": "Whitethorn Digital",
+    "releaseDate": "2022-07-07",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "JA",
+          "ES",
+          "PT",
+          "EN",
+          "FR",
+          "DE",
+          "IT"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/apico-standard-edition-switch-ps5-ps4",
+        "notes": "Physical release by Limited Run Games (North American print)."
+      }
+    ]
+  },
+  {
+    "title": "Astrodogs",
+    "publisher": "Digital Tribe Games",
+    "releaseDate": "2022-04-08",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "EN"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/astrodogs-switch",
+        "notes": "Physical release distributed by Limited Run Games; print region assumed North American, not confirmed."
+      }
+    ]
+  },
+  {
+    "title": "Berserk Boy",
+    "publisher": "Berserkboy Games",
+    "releaseDate": "2024-03-06",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "JA",
+          "ES",
+          "PT",
+          "EN",
+          "FR",
+          "DE",
+          "IT",
+          "RU",
+          "KO",
+          "ZH"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/berserk-boy-standard-edition-switch-ps5",
+        "notes": "Physical release distributed by Limited Run Games; print region assumed North American, not confirmed."
+      }
+    ]
+  },
+  {
+    "title": "Fuga: Melodies of Steel 2",
+    "publisher": "CyberConnect2",
+    "releaseDate": "2023-05-11",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "JA",
+          "EN",
+          "ES",
+          "FR"
+        ],
+        "languageLockedToRegion": true,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/fuga-melodies-of-steel-2-standard-edition-switch-ps5-ps4-xbox",
+        "notes": "Physical release by Limited Run Games (North American print)."
+      }
+    ]
+  },
+  {
+    "title": "Fuga: Melodies of Steel",
+    "publisher": "CyberConnect2",
+    "releaseDate": "2021-07-28",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "JA",
+          "EN",
+          "ES",
+          "PT",
+          "FR",
+          "DE",
+          "IT",
+          "RU",
+          "KO",
+          "ZH"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/fuga-melodies-of-steel-standard-edition-switch-ps5-ps4-xbox",
+        "notes": "Physical release by Limited Run Games (North American print)."
+      }
+    ]
+  },
+  {
+    "title": "Gearshifters",
+    "publisher": "Numskull Games",
+    "releaseDate": "2021-09-30",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "EN",
+          "PT",
+          "ES",
+          "FR",
+          "DE",
+          "IT",
+          "RU"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/gearshifters-switch",
+        "notes": "Physical release distributed by Limited Run Games; print region assumed North American, not confirmed."
+      }
+    ]
+  },
+  {
+    "title": "Little Goody Two Shoes",
+    "publisher": "Square Enix Europe LTD",
+    "releaseDate": "2023-10-31",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "EN"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/little-goody-two-shoes-deluxe-edition-switch-ps5",
+        "notes": "Physical release by Limited Run Games (North American print)."
+      }
+    ]
+  },
+  {
+    "title": "Neon City Riders",
+    "publisher": "Mecha Studios",
+    "releaseDate": "2020-03-12",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "EN",
+          "ES"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/neon-city-riders-switch",
+        "notes": "Physical release distributed by Limited Run Games; print region assumed North American, not confirmed."
+      }
+    ]
+  },
+  {
+    "title": "OneShot: World Machine Edition",
+    "publisher": "DANGEN Entertainment",
+    "releaseDate": "2022-09-22",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "JA",
+          "EN",
+          "PT",
+          "ES",
+          "FR",
+          "RU",
+          "KO",
+          "ZH"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/oneshot-world-machine-edition-switch",
+        "notes": "Physical release distributed by Limited Run Games; print region assumed North American, not confirmed."
+      }
+    ]
+  },
+  {
+    "title": "Prison City",
+    "publisher": "Screenwave Media",
+    "releaseDate": "2023-11-16",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "JA",
+          "EN",
+          "ES",
+          "FR",
+          "PT",
+          "DE",
+          "IT",
+          "KO",
+          "ZH"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/prison-city-standard-edition-switch-ps5",
+        "notes": "Physical release distributed by Limited Run Games; print region assumed North American, not confirmed."
+      }
+    ]
+  },
+  {
+    "title": "Puyo Puyo Champions",
+    "publisher": "Sega",
+    "releaseDate": "2019-05-07",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "EN",
+          "ES",
+          "FR",
+          "DE"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/puyo-puyo-champions-classic-edition-switch-pc",
+        "notes": "Physical release by Limited Run Games (North American print)."
+      }
+    ]
+  },
+  {
+    "title": "Salt and Sacrifice",
+    "publisher": "Devoured Studios",
+    "releaseDate": "2023-11-07",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "JA",
+          "EN",
+          "PT",
+          "ES",
+          "FR",
+          "DE",
+          "IT",
+          "KO",
+          "ZH"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/salt-and-sacrifice-standard-edition-switch-ps4",
+        "notes": "Physical release by Limited Run Games (North American print)."
+      }
+    ]
+  },
+  {
+    "title": "Sea of Solitude: The Director's Cut",
+    "publisher": "Quantic Dream",
+    "releaseDate": "2021-03-04",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "JA",
+          "EN",
+          "ES",
+          "FR",
+          "DE",
+          "IT",
+          "NL",
+          "PT",
+          "RU",
+          "KO",
+          "ZH"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/sea-of-solitude-the-directors-cut-switch",
+        "notes": "Physical release distributed by Limited Run Games; print region assumed North American, not confirmed."
+      }
+    ]
+  },
+  {
+    "title": "Shin chan: Me and the Professor on Summer Vacation -The Endless Seven-Day Journey-",
+    "publisher": "neos",
+    "releaseDate": "2022-08-11",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "EN",
+          "ES",
+          "DE",
+          "PT"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/shin-chan-me-and-the-professor-on-summer-vacation-the-endless-seven-day-journey-switch",
+        "notes": "Physical release distributed by Limited Run Games; print region assumed North American, not confirmed."
+      }
+    ]
+  },
+  {
+    "title": "Slipstream",
+    "publisher": "BlitWorks",
+    "releaseDate": "2022-04-07",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "EN",
+          "PT",
+          "ES",
+          "FR",
+          "DE",
+          "IT",
+          "NL",
+          "RU"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/slipstream-deluxe-edition-switch-ps5",
+        "notes": "Physical release distributed by Limited Run Games; print region assumed North American, not confirmed."
+      }
+    ]
+  },
+  {
+    "title": "Snow Bros. Nick & Tom Special",
+    "publisher": "Clear River Games",
+    "releaseDate": "2022-05-19",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "JA",
+          "EN",
+          "KO",
+          "ZH"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/snow-bros-nick-tom-special-switch",
+        "notes": "Physical release distributed by Limited Run Games; print region assumed North American, not confirmed. Languages taken from the EU eShop listing."
+      }
+    ]
+  },
+  {
+    "title": "STAR OCEAN First Departure R",
+    "publisher": "Square Enix",
+    "releaseDate": "2019-12-05",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "JA",
+          "EN"
+        ],
+        "languageLockedToRegion": true,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/star-ocean-first-departure-r-standard-edition-switch-ps4",
+        "notes": "Physical release by Limited Run Games (North American print)."
+      }
+    ]
+  },
+  {
+    "title": "No More Heroes 2: Desperate Struggle",
+    "publisher": "Marvelous (XSEED)",
+    "releaseDate": "2020-10-28",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "JA",
+          "EN",
+          "ES",
+          "FR",
+          "DE",
+          "IT",
+          "ZH"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/switch-limited-run-100-no-more-heroes-2",
+        "notes": "Physical release by Limited Run Games (North American print)."
+      }
+    ]
+  },
+  {
+    "title": "Dust: An Elysian Tail",
+    "publisher": "Humble Hearts",
+    "releaseDate": "2018-09-10",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "JA",
+          "EN",
+          "ES",
+          "FR",
+          "DE",
+          "IT"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/limited-run-12-dust-an-elysian-tail-preorder",
+        "notes": "Physical release by Limited Run Games (North American print)."
+      }
+    ]
+  },
+  {
+    "title": "Bill & Ted's Excellent Retro Collection",
+    "publisher": "Limited Run Games",
+    "releaseDate": "2023-02-17",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "EN"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/switch-limited-run-152-bill-teds-excellent-retro-collection",
+        "notes": "Physical release by Limited Run Games (North American print)."
+      }
+    ]
+  },
+  {
+    "title": "Arcade Classics Anniversary Collection",
+    "publisher": "Konami",
+    "releaseDate": "2019-04-18",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "EN"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/switch-limited-run-166-arcade-classics-anniversary-collection",
+        "notes": "Physical release by Limited Run Games (North American print)."
+      }
+    ]
+  },
+  {
+    "title": "Kung Fury: Street Rage - ULTIMATE EDITION",
+    "publisher": "Hello There Games",
+    "releaseDate": "2023-03-20",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "JA",
+          "EN",
+          "PT",
+          "ES",
+          "FR",
+          "DE",
+          "RU",
+          "KO",
+          "ZH"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/switch-limited-run-182-kung-fury-street-rage-ultimate-edition",
+        "notes": "Physical release by Limited Run Games (North American print)."
+      }
+    ]
+  },
+  {
+    "title": "Alien: Isolation",
+    "publisher": "Sega Eur",
+    "releaseDate": "2019-12-05",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "JA",
+          "EN",
+          "PT",
+          "ES",
+          "FR",
+          "DE",
+          "IT",
+          "RU"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/switch-limited-run-191-alien-isolation-the-collection",
+        "notes": "Physical release by Limited Run Games (North American print)."
+      }
+    ]
+  },
+  {
+    "title": "Plumbers Don't Wear Ties: Definitive Edition",
+    "publisher": "Limited Run Games",
+    "releaseDate": "2024-03-05",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "EN"
+        ],
+        "languageLockedToRegion": true,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/switch-limited-run-204-plumbers-dont-wear-ties-definitive-edition",
+        "notes": "Physical release by Limited Run Games (North American print)."
+      }
+    ]
+  },
+  {
+    "title": "El Shaddai ASCENSION OF THE METATRON HD Remaster",
+    "publisher": "crim",
+    "releaseDate": "2024-04-28",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "JA",
+          "EN",
+          "ES",
+          "FR",
+          "DE",
+          "IT",
+          "KO",
+          "ZH"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/switch-limited-run-226-el-shaddai-ascension-of-the-metatron-hd-remaster",
+        "notes": "Physical release by Limited Run Games (North American print)."
+      }
+    ]
+  },
+  {
+    "title": "Hatsune Miku Logic Paint S",
+    "publisher": "Crypton Future Media",
+    "releaseDate": "2021-03-18",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "JA",
+          "EN"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/switch-limited-run-239-hatsune-miku-logic-paint-s",
+        "notes": "Physical release by Limited Run Games (North American print)."
+      }
+    ]
+  },
+  {
+    "title": "Rise of the Triad: Ludicrous Edition",
+    "publisher": "Nightdive Studios",
+    "releaseDate": "2023-09-29",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "EN",
+          "ES",
+          "FR",
+          "DE",
+          "IT"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/switch-limited-run-249-rise-of-the-triad-ludicrous-edition",
+        "notes": "Physical release by Limited Run Games (North American print)."
+      }
+    ]
+  },
+  {
+    "title": "Koumajou Remilia Ⅱ: Stranger's Requiem",
+    "publisher": "Cfk",
+    "releaseDate": "2023-12-14",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "EN",
+          "FR"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/switch-limited-run-267-koumajou-remilia-ii-strangers-requiem",
+        "notes": "Physical release by Limited Run Games (North American print)."
+      }
+    ]
+  },
+  {
+    "title": "9 Years of Shadows",
+    "publisher": "Freedom Games",
+    "releaseDate": "2023-11-09",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "JA",
+          "EN",
+          "ES",
+          "FR",
+          "PT",
+          "DE",
+          "RU",
+          "ZH"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/switch-limited-run-270-9-years-of-shadows",
+        "notes": "Physical release by Limited Run Games (North American print)."
+      }
+    ]
+  },
+  {
+    "title": "Fashion Police Squad",
+    "publisher": "No More Robots",
+    "releaseDate": "2023-02-02",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "EN",
+          "ES",
+          "FR",
+          "DE",
+          "RU",
+          "ZH"
+        ],
+        "languageLockedToRegion": true,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/switch-limited-run-274-fashion-police-squad",
+        "notes": "Physical release by Limited Run Games (North American print)."
+      }
+    ]
+  },
+  {
+    "title": "Octodad: Dadliest Catch",
+    "publisher": "Young Horses",
+    "releaseDate": "2017-11-09",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "JA",
+          "EN",
+          "ES",
+          "FR",
+          "DE",
+          "RU",
+          "KO",
+          "ZH"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/switch-limited-run-289-octodad-dadliest-catch",
+        "notes": "Physical release by Limited Run Games (North American print)."
+      }
+    ]
+  },
+  {
+    "title": "ToeJam & Earl: Back in the Groove!",
+    "publisher": "HumaNature Studios",
+    "releaseDate": "2019-03-01",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "JA",
+          "EN",
+          "ES",
+          "PT",
+          "FR",
+          "DE",
+          "IT"
+        ],
+        "languageLockedToRegion": true,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/switch-limited-run-29-toejam-earl-back-in-the-groove-preorder",
+        "notes": "Physical release by Limited Run Games (North American print)."
+      }
+    ]
+  },
+  {
+    "title": "Battle Princess Madelyn Royal Edition",
+    "publisher": "Causal Bit Games",
+    "releaseDate": "2020-04-09",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "EN"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/switch-limited-run-50-battle-princess-madelyn-royal-edition-preorder",
+        "notes": "Physical release by Limited Run Games (North American print)."
+      }
+    ]
+  },
+  {
+    "title": "Streets of Rage 4",
+    "publisher": "DotEmu",
+    "releaseDate": "2020-04-30",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "EN",
+          "PT",
+          "ES",
+          "FR",
+          "DE",
+          "IT",
+          "RU"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/switch-limited-run-65-streets-of-rage-4",
+        "notes": "Physical release by Limited Run Games (North American print)."
+      }
+    ]
+  },
+  {
+    "title": "STAR WARS Episode I Racer",
+    "publisher": "Aspyr",
+    "releaseDate": "2020-06-23",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "JA",
+          "EN",
+          "ES",
+          "FR",
+          "DE",
+          "ZH"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/switch-limited-run-77-star-wars-episode-i-racer",
+        "notes": "Physical release by Limited Run Games (North American print)."
+      }
+    ]
+  },
+  {
+    "title": "The Big Con - GRIFT OF THE YEAR EDITION",
+    "publisher": "Mighty Yell",
+    "releaseDate": "2022-06-01",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "EN",
+          "ES",
+          "FR",
+          "PT",
+          "DE",
+          "ZH"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/the-big-con-grift-of-the-year-edition-switch-ps5",
+        "notes": "Physical release distributed by Limited Run Games; print region assumed North American, not confirmed."
+      }
+    ]
+  },
+  {
+    "title": "Tokyo Dark – Remembrance –",
+    "publisher": "Unties",
+    "releaseDate": "2019-11-07",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "EN",
+          "DE"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/tokyo-dark-remembrance-switch",
+        "notes": "Physical release distributed by Limited Run Games; print region assumed North American, not confirmed."
+      }
+    ]
+  },
+  {
+    "title": "Tomb Raider I-III Remastered",
+    "publisher": "Aspyr",
+    "releaseDate": "2024-02-14",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "EN",
+          "PT",
+          "ES",
+          "FR",
+          "DE",
+          "IT",
+          "NL",
+          "RU"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/tomb-raider-i-iii-remastered-switch",
+        "notes": "Physical release distributed by Limited Run Games; print region assumed North American, not confirmed."
+      }
+    ]
+  },
+  {
+    "title": "Toy Soldiers HD",
+    "publisher": "Accelerate Games",
+    "releaseDate": "2022-12-31",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "JA",
+          "EN",
+          "PT",
+          "ES",
+          "FR",
+          "DE",
+          "IT",
+          "RU",
+          "KO",
+          "ZH"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/toy-soldiers-hd-switch",
+        "notes": "Physical release distributed by Limited Run Games; print region assumed North American, not confirmed."
+      }
+    ]
+  },
+  {
+    "title": "Worldless",
+    "publisher": "Coatsink Software",
+    "releaseDate": "2023-11-21",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "JA",
+          "PT",
+          "EN",
+          "ES",
+          "FR",
+          "DE",
+          "IT",
+          "RU",
+          "KO",
+          "ZH"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://limitedrungames.com/products/worldless-standard-edition-switch-ps5",
+        "notes": "Physical release by Limited Run Games (North American print)."
+      }
+    ]
+  },
+  {
+    "title": "The Excavation of Hob's Barrow",
+    "publisher": "Wadjet Eye Games",
+    "releaseDate": "2023-01-25",
+    "revisions": [
+      {
+        "regionOfCart": "US",
+        "regionFree": "REGION_FREE",
+        "cartridgeFormat": "FULL_CARTRIDGE",
+        "languages": [
+          "EN"
+        ],
+        "languageLockedToRegion": false,
+        "dataSource": "SCRAPED",
+        "sourceCitation": "https://www.lostincult.co.uk/editions",
+        "notes": "Physical release by Lost in Cult EDITIONS (North American print)."
+      }
+    ]
   }
 ]
