@@ -13,10 +13,11 @@ export default async function SubmitPage({
   const defaultGameId = typeof params.gameId === "string" ? params.gameId : undefined;
   const session = await auth();
 
-  const games = await prisma.game.findMany({
-    select: { id: true, title: true },
-    orderBy: { title: "asc" },
-  });
+  // Only signed-in visitors see the form, so don't load the game list (a
+  // database query) for signed-out visitors and crawlers.
+  const games = session?.user
+    ? await prisma.game.findMany({ select: { id: true, title: true }, orderBy: { title: "asc" } })
+    : [];
 
   return (
     <main className="mx-auto flex w-full max-w-2xl flex-1 flex-col gap-6 px-4 py-8">

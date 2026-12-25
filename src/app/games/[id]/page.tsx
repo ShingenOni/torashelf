@@ -12,7 +12,7 @@ import {
   ViewerReportButton,
   ViewerVotePanel,
 } from "@/components/GameViewer";
-import { getGameWithRevisions } from "@/lib/games";
+import { getGameIdsForPrerender, getGameWithRevisions } from "@/lib/games";
 import {
   CART_REGION_LABELS,
   CARTRIDGE_FORMAT_LABELS,
@@ -95,16 +95,17 @@ function describeCorrectionChanges(original: RevisionLike, correction: RevisionL
   return changes;
 }
 
-// Served as a cached copy shared by every visitor. Votes, submissions and
-// corrections already call revalidatePath for this page, so changes show up
-// right away; the daily revalidate is only a safety net. The empty
-// generateStaticParams means nothing is rendered at build time (no database
-// needed to deploy) — each page is rendered on its first visit, then cached.
+// Served as a cached copy shared by every visitor, with no timed expiry.
+// Votes, submissions, corrections and reports call revalidatePath for this
+// page, so changes show up right away; nothing else re-renders it.
+// generateStaticParams renders every game at build time on production
+// deploys, so crawlers never trigger a render. Games added later render
+// once on their first visit, then stay cached.
 // The viewer's own vote/collection state loads in the browser (GameViewer).
-export const revalidate = 86400;
+export const revalidate = false;
 
 export async function generateStaticParams() {
-  return [];
+  return getGameIdsForPrerender();
 }
 
 export default async function GameDetailPage({ params }: { params: Promise<{ id: string }> }) {
