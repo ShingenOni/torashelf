@@ -38,11 +38,8 @@ export async function setCollectionStatus(formData: FormData): Promise<Collectio
     return { error: "Invalid status." };
   }
 
-  const revision = await prisma.gameRevision.findUniqueOrThrow({
-    where: { id: gameRevisionId },
-    select: { gameId: true },
-  });
-  revalidatePath(`/games/${revision.gameId}`);
+  // The public game page doesn't show collection data (it loads per-viewer
+  // in the browser), so only the private collection page needs refreshing.
   revalidatePath("/collection");
 
   return { error: null };

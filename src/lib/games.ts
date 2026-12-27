@@ -2,15 +2,19 @@ import { unstable_cache } from "next/cache";
 import { prisma } from "@/lib/db";
 
 // Tag for cached public lists (browse, publishers, /recent, leaderboard,
-// sitemap). Community actions revalidate it so new data shows up promptly;
-// otherwise entries refresh every CATALOG_REVALIDATE_SECONDS.
+// sitemap). These never expire on a timer: a timed expiry means any crawler
+// request after it runs a query, and steady crawling then keeps Neon awake.
+// Instead, every community write (submission, correction, vote, report)
+// calls revalidateTag(CATALOG_TAG), and each deploy starts a fresh cache
+// (the deployment id is part of the key) so data written outside the app,
+// such as by the seed scripts, shows up after a redeploy.
 export const CATALOG_TAG = "catalog";
-export const CATALOG_REVALIDATE_SECONDS = 600;
+const CACHE_GENERATION = process.env.VERCEL_DEPLOYMENT_ID ?? process.env.VERCEL_GIT_COMMIT_SHA ?? "local";
 
 // Note: cached results come back JSON-parsed, so Date fields arrive as
 // strings on a cache hit — wrap with new Date() before using them.
 export function cachedCatalog<A extends unknown[], R>(fn: (...args: A) => Promise<R>, key: string) {
-  return unstable_cache(fn, [key], { tags: [CATALOG_TAG], revalidate: CATALOG_REVALIDATE_SECONDS });
+  return unstable_cache(fn, [key, CACHE_GENERATION], { tags: [CATALOG_TAG], revalidate: false });
 }
 
 export type BrowseFilters = {
@@ -169,3 +173,20 @@ export async function getGameWithRevisions(id: string) {
 
 export const getCachedBrowseGames = cachedCatalog(getBrowseGames, "browse-games");
 export const getCachedPublishers = cachedCatalog(getPublishers, "publishers");
+
+// Game ids to render at build time. Only production builds do this (preview
+// builds skip it, so a branch push doesn't wake the database), and if the
+// database can't be reached the build still succeeds: pages then render on
+// their first visit instead, as they did before.
+export async function getGameIdsForPrerender(): Promise<{ id: string }[]> {
+  if (process.env.VERCEL_ENV && process.env.VERCEL_ENV !== "production") return [];
+  try {
+    const timeout = new Promise<never>((_, reject) =>
+      setTimeout(() => reject(new Error("timed out after 20s")), 20_000).unref(),
+    );
+    return await Promise.race([prisma.game.findMany({ select: { id: true } }), timeout]);
+  } catch (error) {
+    console.warn(`[build] Skipping game page pre-render, database unavailable: ${String(error)}`);
+    return [];
+  }
+}
